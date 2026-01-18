@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons - MAPEH Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="lessons.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap"></i> MAPEH Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lessons.html">Lessons</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-book-open"></i> Lesson Library</h1>
+            <p>Comprehensive lesson modules for each MAPEH subject</p>
+        </div>
+    </section>
+
+    <!-- Lessons Section -->
+    <section class="lessons-section">
+        <div class="container">
+		
+            <!-- Music Lessons -->
+            <div id="music" class="subject-block">
+                <div class="subject-header">
+                    <div class="subject-icon music-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div>
+                        <h2>Music Lessons</h2>
+                        <p>Explore Philippine indigenous music, musical elements, and performance skills</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">01</div>
+                            <h4>Philippine Indigenous Music</h4>
+                            <p>Study traditional instruments and cultural music from various regions</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-6 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('music', 0)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">02</div>
+                            <h4>Musical Elements</h4>
+                            <p>Learn rhythm, melody, harmony, and musical notation fundamentals</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-8</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 3-4 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('music', 1)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">03</div>
+                            <h4>Filipino Folk Songs</h4>
+                            <p>Master traditional songs from different Philippine regions</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-9</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 2-3 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('music', 2)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arts Lessons -->
+            <div id="arts" class="subject-block">
+                <div class="subject-header">
+                    <div class="subject-icon arts-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div>
+                        <h2>Arts Lessons</h2>
+                        <p>Discover artistic principles, indigenous crafts, and creative expression</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">01</div>
+                            <h4>Elements & Principles of Art</h4>
+                            <p>Master the fundamental building blocks of visual art</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-8</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-5 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('arts', 0)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">02</div>
+                            <h4>Indigenous Arts & Crafts</h4>
+                            <p>Explore traditional Filipino artistic practices and techniques</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 5-6 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('arts', 1)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">03</div>
+                            <h4>National Artists & Masterpieces</h4>
+                            <p>Study Philippine National Artists and their contributions</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 9-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 3-4 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('arts', 2)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Physical Education Lessons -->
+            <div id="pe" class="subject-block">
+                <div class="subject-header">
+                    <div class="subject-icon pe-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <div>
+                        <h2>Physical Education Lessons</h2>
+                        <p>Develop fitness, skills, and sportsmanship through Philippine games and sports</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">01</div>
+                            <h4>Traditional Games & Sports</h4>
+                            <p>Learn and play classic Filipino childhood games</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-6 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('pe', 0)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">02</div>
+                            <h4>Physical Fitness & Conditioning</h4>
+                            <p>Build strength, endurance, and overall physical wellness</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 6-8 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('pe', 1)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">03</div>
+                            <h4>Team Sports: Basketball</h4>
+                            <p>Master basketball fundamentals and team strategies</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 8-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 6-8 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('pe', 2)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">04</div>
+                            <h4>Philippine Folk Dance</h4>
+                            <p>Learn traditional dances and rhythmic movements</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-9</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-5 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('pe', 3)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Health Lessons -->
+            <div id="health" class="subject-block">
+                <div class="subject-header">
+                    <div class="subject-icon health-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div>
+                        <h2>Health Lessons</h2>
+                        <p>Build healthy habits and understand wellness for life</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">01</div>
+                            <h4>Personal Health & Hygiene</h4>
+                            <p>Develop good hygiene practices for daily wellness</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-8</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 3-4 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('health', 0)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">02</div>
+                            <h4>Nutrition & Healthy Eating</h4>
+                            <p>Learn about balanced nutrition using Filipino foods</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 7-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-6 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('health', 1)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">03</div>
+                            <h4>Disease Prevention & Control</h4>
+                            <p>Understand and prevent common diseases in the Philippines</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 8-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 5-6 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('health', 2)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">04</div>
+                            <h4>Mental Health & Wellness</h4>
+                            <p>Build emotional resilience and mental well-being</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 9-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-5 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('health', 3)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="lesson-item">
+                            <div class="lesson-number">05</div>
+                            <h4>First Aid & Emergency Response</h4>
+                            <p>Learn life-saving first aid techniques</p>
+                            <div class="lesson-badges">
+                                <span class="badge-grade">Grade 9-10</span>
+                                <span class="badge-duration"><i class="fas fa-clock"></i> 4-5 weeks</span>
+                            </div>
+                            <button class="btn-view-lesson" onclick="openLessonDetail('health', 4)">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="lessonModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-graduation-cap"></i> MAPEH Hub</h4>
+                    <p>Empowering Filipino educators with comprehensive teaching resources.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="lessons.html">Lessons</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 MAPEH Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lessonData.js"></script>
+    <script src="lessons.js"></script>
+	
+</body>
+</html>
