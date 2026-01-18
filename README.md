@@ -23,10 +23,10 @@ MAPEH Hub is a web-based digital library designed to empower Filipino educators 
 
 ## 👥 The Development Team
 Developed by 3rd-Year BSIT Students at **Polytechnic University of the Philippines - Biñan**:
-* **Jester Von Resma** - Platform Developer
 * **Aiello Gabriel Lastrella** - Platform Developer
-* **Frederick Jericho Rosales** - Platform Developer
 * **Wendelyn Salazar** - Platform Developer
+* **Frederick Jericho Rosales** - Platform Developer
+* **Jester Von Resma** - Platform Developer
 * **Jerome Mallari** - Platform Developer
 
 ## 📝 License
